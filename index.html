@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sinergia Countdown</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4565fa" />
+  <link rel="manifest" href="manifest.json" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="screen-wrapper">
+    <div class="content">
+      <!-- Logo flotante (modo conteo) -->
+      <div id="logoWrapper" class="logo-wrapper">
+        <img src="https://i.imgur.com/0AbqCJI.png" alt="Logo Sinergia" />
+      </div>
+
+      <!-- Timer centrado -->
+      <div class="timer-container" id="timerContainer">
+        <div class="timer-inner">
+          <div id="timerDisplay" class="timer-text">5:00</div>
+        </div>
+      </div>
+
+      <!-- Slot para personajes (modo conteo) -->
+      <div id="characterSlot" class="character-slot left">
+        <img id="characterImg" src="" alt="Personaje" />
+      </div>
+
+      <!-- Pantalla final -->
+      <div id="endScreen" class="end-screen">
+        <div class="end-logo">
+          <img src="https://i.imgur.com/0AbqCJI.png" alt="Logo Sinergia" />
+        </div>
+        <h1 class="end-title">Bienvenidos a Sinergia 2025</h1>
+        <div class="end-characters-wrapper">
+          <div class="end-characters">
+            <img class="end-character" src="https://i.imgur.com/M5eQjN3.png" alt="Personaje 1" />
+            <img class="end-character" src="https://i.imgur.com/4eKfIWA.png" alt="Personaje 2" />
+            <img class="end-character" src="https://i.imgur.com/fO2KegW.png" alt="Personaje 3" />
+            <img class="end-character" src="https://i.imgur.com/fVrqFVX.png" alt="Personaje 4" />
+            <img class="end-character" src="https://i.imgur.com/lCJ9xBU.png" alt="Personaje 5" />
+            <img class="end-character" src="https://i.imgur.com/vRq1ROx.png" alt="Personaje 6" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Botón play -->
+      <button id="startBtn" aria-label="Play"></button>
+
+      <!-- Botón settings (tiempo) -->
+      <button id="settingsBtn" aria-label="Ajustar tiempo">⚙</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
